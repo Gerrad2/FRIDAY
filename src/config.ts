@@ -121,13 +121,13 @@ export const TTS_ENGINE: 'kokoro' | 'system' = choice(
   'system',
 )
 
-/** Local Whisper is the free default; browser recognition remains available as
- * a fallback for machines that cannot run the in-browser model. */
+/** Browser recognition reacts to interim results for a quicker wake response.
+ * Local Whisper remains available for users who prefer on-device processing. */
 export const VOICE_INPUT: 'local' | 'browser' = choice(
   'VITE_VOICE_INPUT',
   import.meta.env.VITE_VOICE_INPUT,
   ['local', 'browser'] as const,
-  'local',
+  'browser',
 )
 
 /**

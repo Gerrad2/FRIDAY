@@ -10,7 +10,9 @@ Anthropic API with its own key and billing.
 Ollama's model runs on your laptop without a model API charge. Its download
 takes disk space and it uses your computer's memory and power. Cloud options
 still use the limits or billing attached to their accounts. Voice recognition
-uses local Whisper by default; optional ElevenLabs uses a hosted speech service.
+uses browser speech recognition by default for quick wake response; this may
+send audio to the browser's speech service. Set `VITE_VOICE_INPUT=local` to use
+in-browser Whisper processing instead. Optional ElevenLabs uses a hosted speech service.
 
 ---
 
@@ -293,7 +295,7 @@ Everything is optional in bridge mode. Frontend settings live in `.env.local`
 |---|---|
 | `VITE_BACKEND` | `ollama` (default), `bridge`, or `direct` |
 | `VITE_OLLAMA_MODEL` | Local Ollama model (default `qwen3.5:4b`) |
-| `VITE_VOICE_INPUT` | `local` (default Whisper) or `browser` fallback |
+| `VITE_VOICE_INPUT` | `browser` (fast default) or `local` (in-browser Whisper) |
 | `VITE_BRIDGE_URL` | Where to reach the bridge |
 | `VITE_TTS_ENGINE` | `system` or `kokoro` |
 | `VITE_KOKORO_VOICE` | Voice for the Kokoro engine |

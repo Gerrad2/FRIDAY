@@ -20,7 +20,7 @@ The bridge listens on this computer only. Friday can read the dedicated `~/.jarv
 
 Ask Friday to read a Desktop file by its name or path. Only put files there that you are comfortable having the selected AI model process. Avoid passwords, account tokens, private keys, and sensitive personal information. Do not turn on write access for voice commands.
 
-The browser's wake-word detector uses Chrome/Edge speech recognition and may send audio to that service. After waking, local Whisper handles transcription by default. The noise setting cannot identify a particular speaker. Microphone and camera access remain controlled by browser permission prompts.
+Voice uses Chrome/Edge speech recognition by default for faster wake response; it may send audio to the browser's speech service. To process speech with local Whisper instead, set `VITE_VOICE_INPUT=local` before building. The noise setting cannot identify a particular speaker. Microphone and camera access remain controlled by browser permission prompts.
 
 Friday is not connected to the public internet as a remote service. The launchers do not expose it through your router or set up remote access. Remote use needs a private network and strong authentication; never forward the local ports directly to the internet.
 

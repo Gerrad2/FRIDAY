@@ -79,7 +79,7 @@ const WAKE_DEBOUNCE = 1500
  * indication why. Better a rare false wake than a name that does not answer.
  */
 const WAKE =
-  /\b(?:hey|hi|ok|okay|yo)?\s*(?:friday|fridy|freddie|friday's)\b(?!'s)/i
+  /\b(?:hey|hi|ok|okay|yo)?\s*(?:friday|fry\s+day|fridy)\b(?!'s)/i
 
 /** Everything after the wake phrase, which is usually the actual command. */
 function afterWake(text: string): string {
